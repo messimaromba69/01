@@ -1,0 +1,30 @@
+body{
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: aliceblue;
+  font-family: sans-serif;
+}
+.contador-container{
+  background-color: aliceblue;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgb(0, 0, 0.1);
+  text-align: center;
+}
+button{
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  margin: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover{
+  background-color: #005b;
+}
